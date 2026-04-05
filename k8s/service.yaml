@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: recipe-service
+  namespace: 23mh1a05k8-dev
+spec:
+  selector:
+    app: recipe-app
+  ports:
+    - protocol: TCP
+      port: 3000
+      targetPort: 3000
+  type: ClusterIP
