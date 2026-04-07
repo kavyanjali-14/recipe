@@ -9,12 +9,10 @@
             font-family: Arial, sans-serif;
             height: 100vh;
 
-            /* 🌄 BACKGROUND IMAGE */
             background: url('https://images.unsplash.com/photo-1504754524776-8f4f37790ca0') no-repeat center center/cover;
             position: relative;
         }
 
-        /* 🔵 BLUR OVERLAY */
         body::before {
             content: "";
             position: absolute;
@@ -34,7 +32,7 @@
             z-index: 1;
         }
 
-        /* ✨ CARD */
+       
         .card {
             background: rgba(255, 255, 255, 0.9); /* more white */
             padding: 30px;
@@ -57,7 +55,7 @@
             flex-wrap: wrap;
         }
 
-        /* 📦 SEPARATE BOXES */
+    
         .section {
             flex: 1;
             min-width: 250px;
@@ -109,19 +107,17 @@
 
 <div class="row">
 
-    <!-- 🥗 INGREDIENTS -->
+    
     <div class="section">
         <h3>Ingredients</h3>
         <p><%= recipe.ingredients %></p>
     </div>
 
-    <!-- 🔥 PROCESS -->
     <div class="section">
         <h3>Process</h3>
         <p><%= recipe.instructions %></p>
     </div>
 
-    <!-- 🖼 IMAGE -->
     <div class="section">
         <h3>Image</h3>
         <img src="/<%= recipe.imagePath %>" />
@@ -137,3 +133,4 @@
 
 </body>
 </html>
+   
